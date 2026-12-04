@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fdm-threads"
+dynamic = ["version"]
+description = "Screw threads that print on FDM printers without supports, as manifold3d solids"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy", "manifold3d>=3.0"]
+keywords = ["3d-printing", "fdm", "threads", "cad", "manifold3d", "stl"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Manufacturing",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: 3D Modeling",
+    "Topic :: Printing",
+]
+
+[project.urls]
+Homepage = "https://github.com/marcosz190/fdm-threads"
+Issues = "https://github.com/marcosz190/fdm-threads/issues"
+
+[tool.setuptools]
+packages = ["fdm_threads"]
+
+[tool.setuptools.dynamic]
+version = { attr = "fdm_threads.__version__" }

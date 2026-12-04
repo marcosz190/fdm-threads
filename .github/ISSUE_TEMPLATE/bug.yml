@@ -1,0 +1,22 @@
+name: Bug report
+description: Something is wrong with the generated geometry or the code
+labels: ["bug"]
+body:
+  - type: textarea
+    id: code
+    attributes:
+      label: Code to reproduce
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what you expected
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: fdm-threads 0.1.0, manifold3d 3.x, Python 3.12, OS

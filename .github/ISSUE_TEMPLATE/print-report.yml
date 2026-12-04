@@ -1,0 +1,32 @@
+name: Print report
+description: Tell us how a thread printed on your machine
+labels: ["print report"]
+body:
+  - type: input
+    id: printer
+    attributes:
+      label: Printer and nozzle
+      placeholder: Bambu Lab A1, 0.4 mm
+    validations:
+      required: true
+  - type: input
+    id: material
+    attributes:
+      label: Filament and layer height
+      placeholder: PLA, 0.2 mm
+    validations:
+      required: true
+  - type: input
+    id: params
+    attributes:
+      label: Diameter, pitch, depth, clearance
+      placeholder: 20 mm, 2.5, 1.0, 0.35
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: How did it fit?
+      description: Too tight, too loose, runs smooth? Which nut from examples/clearance_test.py fit best? Photos help.
+    validations:
+      required: true
